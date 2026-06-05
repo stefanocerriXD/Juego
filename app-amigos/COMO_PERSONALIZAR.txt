@@ -1,0 +1,58 @@
+═══════════════════════════════════════════════════
+  CÓMO PERSONALIZAR LA APP DE AMIGOS
+═══════════════════════════════════════════════════
+
+1. CAMBIAR NOMBRES Y EMOJIS
+   Abrí index.html con un editor de texto (Notepad, VS Code, etc.)
+   Buscá la sección "CONFIGURACIÓN" y editá:
+     nombre: 'Facu'   →  el nombre que aparece en pantalla
+     emoji:  '😎'     →  el emoji que se muestra (si no hay foto)
+
+2. PONER FOTOS REALES
+   a) Copiá la foto en la carpeta "fotos/"
+      Ej: fotos/facu.jpg
+   b) En el archivo index.html, en la sección de configuración,
+      cambiá la línea:
+        foto: '',
+      por:
+        foto: 'fotos/facu.jpg',
+
+3. CAMBIAR COLORES
+   Editá la propiedad "color" con cualquier color hexadecimal:
+     color: '#FF6B6B',   →  rojo
+     color: '#4ECDC4',   →  verde agua
+     color: '#FFD700',   →  dorado
+     color: '#A855F7',   →  violeta
+
+4. CAMBIAR FRASES
+   Editá el array "frases" con lo que quieras que aparezca al tocar:
+     frases: ['🔥 FACU!!', '😎 SIUU', '🚀 CRACK!'],
+
+5. AGREGAR SONIDOS PROPIOS
+   a) Copiá el archivo MP3/WAV en la carpeta "sonidos/"
+      Ej: sonidos/facu.mp3
+   b) En la configuración, cambiá:
+        audio: '',
+      por:
+        audio: 'sonidos/facu.mp3',
+
+6. SONIDOS INTEGRADOS (sin archivos externos)
+   Si no ponés un archivo de audio, usá uno de estos sonidos generados:
+     sonido: 'grave'     →  golpe grave de bombo
+     sonido: 'agudo'     →  pop agudo con chispas
+     sonido: 'bocina'    →  bocina divertida
+     sonido: 'fanfarre'  →  fanfarria ascendente
+
+7. AGREGAR MÁS AMIGOS
+   Agregá más objetos al array AMIGOS en index.html,
+   y duplicá los dos paneles HTML (los div con class="panel").
+
+═══════════════════════════════════════════════════
+  CÓMO USARLA
+═══════════════════════════════════════════════════
+
+  - Doble click en index.html para abrirla en el navegador
+  - Funciona en celular si la abrís desde la red local
+  - No necesita internet ni instalación
+
+═══════════════════════════════════════════════════
